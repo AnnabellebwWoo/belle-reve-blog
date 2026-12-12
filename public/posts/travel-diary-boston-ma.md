@@ -1,7 +1,7 @@
 ---
 title: "Travel Diary: Boston, MA"
 excerpt: A weekend in Boston and Cambridge, Massachusetts
-categories: [misc]
+categories: [travel]
 publishedDate: "2024-06-13T12:00:00"
 tags: boston, cambridge, massachusetts, montreal, travel, travel-diary
 thumbnail: "/images/boston-cover.jpg"

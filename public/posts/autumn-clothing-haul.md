@@ -1,7 +1,7 @@
 ---
 title: Autumn Clothing Haul!
 excerpt: New clothes for the fall.
-categories: [clothing]
+categories: [favourites]
 publishedDate: "2023-10-13T12:00:00"
 tags:
 thumbnail: "/images/haul-feature.jpg"

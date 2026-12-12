@@ -1,7 +1,7 @@
 ---
 title: Coastal Weekend Getaway
 excerpt: Solo trip to St. Martin's
-categories: [misc]
+categories: [travel]
 publishedDate: "2026-07-19T12:00:00"
 tags: travel, maritimes, canada, new brunswick, coastal
 thumbnail: "/images/coastal/lighthouse.JPG"
