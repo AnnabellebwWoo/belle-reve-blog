@@ -1,6 +1,6 @@
 ---
 title: "Travel Diary: Road Trip Across Eastern Canada"
-categories: [misc]
+categories: [travel]
 publishedDate: "2023-07-30T12:00:00"
 excerpt: A quick summary of my trip.
 tags: canada, travel

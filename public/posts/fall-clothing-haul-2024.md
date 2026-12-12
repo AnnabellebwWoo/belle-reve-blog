@@ -1,7 +1,7 @@
 ---
 title: Fall Clothing Haul 2024
 excerpt: New clothing picks for the colder weather.
-categories: [clothing]
+categories: [favourites]
 publishedDate: "2024-12-13T12:00:00"
 tags: brandy-melville, clothes, hair, haul, lush, shopping, toronto
 thumbnail: "/images/fall-haul-24.jpg"

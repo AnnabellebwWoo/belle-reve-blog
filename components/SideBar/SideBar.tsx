@@ -17,7 +17,7 @@ const Sidebar = ({ recentPosts, isOpen = false, onClose, className }: SidebarPro
       <nav className={styles.mobileNav}>
         <Link href="/"onClick={onClose}>Home</Link>
         <Link href="/blog/category/beauty">Beauty</Link>
-        <Link href="/blog/category/clothing">Clothing</Link>
+        <Link href="/blog/category/travel">Travel</Link>
         <Link href="/blog/category/favourites">Favourites</Link>
         <Link href="/blog/category/STEM">STEM</Link>
         <Link href="/blog/category/opinion">Opinion</Link>

@@ -21,7 +21,7 @@ const HeaderLinks = () => {
             <Link href="/blog/category/beauty">Beauty</Link>
           </li>
           <li>
-            <Link href="/blog/category/clothing">Clothing</Link>
+            <Link href="/blog/category/travel">Travel</Link>
           </li>
           <li>
             <Link href="/blog/category/favourites">Favourites</Link>

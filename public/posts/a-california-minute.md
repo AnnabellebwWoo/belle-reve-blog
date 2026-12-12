@@ -1,7 +1,7 @@
 ---
 title: a california minute
 excerpt: some fun things I did in my short time in SF
-categories: [misc]
+categories: [travel]
 publishedDate: "2026-04-27T12:00:00"
 tags: travel, san francisco, california
 thumbnail: "/images/op1.jpg"

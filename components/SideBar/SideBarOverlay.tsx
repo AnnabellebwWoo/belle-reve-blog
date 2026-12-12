@@ -31,8 +31,8 @@ export default function SideBarOverlay({
         <Link href="/blog/category/beauty" onClick={onClose}>
           Beauty
         </Link>
-        <Link href="/blog/category/clothing" onClick={onClose}>
-          Clothing
+        <Link href="/blog/category/travel" onClick={onClose}>
+          Travel
         </Link>
         <Link href="/blog/category/favourites" onClick={onClose}>
           Favourites
